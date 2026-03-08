@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Guide - 11-dars: Taqdimotga tayyorgarlik</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        body { background-color: #0F172A; color: #e2e8f0; font-family: 'Montserrat', sans-serif; scroll-behavior: smooth; }
+        .pdp-cyan { color: #00D1D1; }
+        .bg-pdp-cyan { background-color: #00D1D1; }
+        .border-pdp-cyan { border-color: #00D1D1; }
+
+        .glass-nav { background: rgba(15, 23, 42, 0.9); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(0, 209, 209, 0.1); }
+        .timeline-container { position: relative; padding-left: 2.5rem; }
+        .timeline-line { position: absolute; left: 15px; top: 0; bottom: 0; width: 2px; background: linear-gradient(to bottom, #00D1D1 0%, #1E293B 100%); }
+
+        .step-card { background: #1E293B; border: 1px solid #334155; transition: all 0.3s ease; position: relative; }
+        .step-card:hover { border-color: #00D1D1; box-shadow: 0 0 20px rgba(0, 209, 209, 0.05); transform: translateY(-2px); }
+        .step-dot { position: absolute; left: -2.9rem; top: 1.5rem; width: 16px; height: 16px; border-radius: 50%; background: #0F172A; border: 3px solid #00D1D1; z-index: 10; }
+
+        .pdp-badge { background: rgba(0, 209, 209, 0.1); color: #00D1D1; padding: 4px 10px; border-radius: 6px; font-size: 11px; font-weight: 800; border: 1px solid rgba(0, 209, 209, 0.2); }
+        .teacher-tip { background: rgba(234, 179, 8, 0.1); border-left: 4px solid #eab308; padding: 1rem; border-radius: 0 8px 8px 0; margin: 1rem 0; }
+        .project-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+        .project-item { background: rgba(15, 23, 42, 0.5); border: 1px solid #334155; padding: 12px; border-radius: 12px; font-size: 10px; transition: 0.2s; }
+        .bot-id { color: #00D1D1; font-family: 'Fira Code', monospace; font-weight: 600; }
+
+        /* Presentation points styling */
+        .speech-box { background: rgba(0, 209, 209, 0.05); border: 1px dashed #00D1D1; padding: 15px; border-radius: 12px; margin-top: 10px; }
+        .exam-warning { background: rgba(239, 68, 68, 0.1); border: 2px solid #ef4444; padding: 20px; border-radius: 16px; margin: 2rem 0; text-align: center; }
+
+        /* Logo Styles */
+        .pdp-logo-circle { width: 40px; height: 40px; background: #00D1D1; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 15px rgba(0, 209, 209, 0.3); }
+        .pdp-logo-icon { width: 24px; height: 12px; background: #0F172A; border-radius: 8px; display: flex; align-items: center; justify-content: center; }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <!-- Navigatsiya paneli -->
+    <nav class="glass-nav fixed w-full top-0 z-50 h-16 flex items-center justify-between px-6">
+        <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-slate-800 border border-pdp-cyan flex items-center justify-center text-pdp-cyan text-xl">
+                <i class="fas fa-microphone-alt"></i>
+            </div>
+            <div>
+                <h1 class="font-bold text-white text-sm md:text-base leading-none">Teacher<span class="text-orange-400">Guide</span></h1>
+                <p class="text-[10px] text-gray-500 uppercase tracking-widest mt-1">11-dars: Taqdimot Repetitsiyasi</p>
+            </div>
+        </div>
+
+        <div class="flex items-center gap-3">
+            <div class="flex flex-col text-right leading-none">
+                <span class="text-white font-black text-lg tracking-tighter">PDP</span>
+                <span class="pdp-cyan font-bold text-[10px] uppercase tracking-tighter leading-none">Junior</span>
+            </div>
+            <div class="pdp-logo-circle">
+                <div class="pdp-logo-icon">
+                    <span class="text-[7px] text-[#00D1D1] font-bold mt-[-1px]">&gt;_</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-28 pb-20 px-4 md:px-8 max-w-4xl mx-auto">
+
+        <!-- Dars Maqsadi -->
+        <section class="mb-12 bg-gradient-to-br from-slate-800 to-slate-900 p-8 rounded-2xl border border-pdp-cyan/20 shadow-2xl relative overflow-hidden">
+            <div class="absolute -right-12 -top-12 text-[150px] text-slate-700 opacity-10"><i class="fas fa-comments"></i></div>
+            <h2 class="text-2xl font-bold text-white mb-4 flex items-center gap-3 relative z-10">
+                <i class="fas fa-bullseye text-pdp-cyan"></i> Dars Maqsadi
+            </h2>
+            <p class="text-gray-300 text-sm leading-relaxed relative z-10">
+                Ushbu dars <b>100% loyihani gapirib berish (Public Speaking)</b> mahoratini oshirishga bag'ishlanadi. Har bir o'quvchi o'zining tayyor loyihasini guruh oldida namoyish etishni va texnik mantiqini tushuntirishni o'rganadi. Maqsad — talabalarni kelasi darsdagi <b>Imtihon kuniga</b> ruhan va texnik tayyorlash.
+            </p>
+        </section>
+
+        <!-- IMTIHON ESLATMASI -->
+        <div class="exam-warning">
+            <i class="fas fa-exclamation-triangle text-3xl text-red-500 mb-2"></i>
+            <h2 class="text-xl font-black text-white uppercase tracking-tighter">Muhim Eslatma!</h2>
+            <p class="text-sm text-gray-300 mt-2">Keyingi dars — <b>EXAM PRESENTATION DAY</b>. Bugungi repetitsiya imtihon natijasiga to'g'ridan-to'g'ri ta'sir qiladi.</p>
+        </div>
+
+        <div class="timeline-container">
+            <div class="timeline-line"></div>
+
+            <!-- 1. Loyihalarni Yakuniy Tekshirish -->
+            <div class="mb-12 relative">
+                <div class="step-dot border-blue-400"></div>
+                <div class="step-card p-6 rounded-2xl border-l-4 border-blue-400">
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="pdp-badge flex items-center gap-2"><i class="far fa-clock"></i> 15 daqiqa</span>
+                        <div class="text-blue-400 font-bold text-xs uppercase tracking-widest">1-qadam</div>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">Yakuniy holat (Final Polish)</h3>
+                    <p class="text-[11px] text-gray-400 leading-relaxed">
+                        Loyihalar 100% bitganligini tasdiqlang. Har bir o'quvchi o'z loyihasini tekshirib chiqadi. Namuna sifatida quyidagi loyihalar bazasini eslatib o'ting:
+                    </p>
+                    <div class="project-grid">
+                        <div class="project-item"><b class="pdp-cyan">Taomlar:</b> @EVOS_Jbot, @oqtepalavash_bot, @maxwaymasterfood_bot, @rayhonmilliytaomlari777_bot, @UzbegimMilliyTaomlariBot, @bellissimo_bot</div>
+                        <div class="project-item"><b class="pdp-cyan">Xizmatlar:</b> @korzinka_uzbot, @HAVAS_Jbot, @Taqiqrobot, @Xisoblovchibot, @MajburiyRoBot, @Tarnovbot</div>
+                        <div class="project-item"><b class="pdp-cyan">Tools:</b> @Chaqqon_robot, Mix bot, AI bot, PDP Junior bot</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Taqdimot Nutqi Strukturasi -->
+            <div class="mb-12 relative">
+                <div class="step-dot border-pdp-cyan"></div>
+                <div class="step-card p-6 rounded-2xl border-l-4 border-pdp-cyan shadow-xl">
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="pdp-badge"><i class="far fa-clock"></i> 25 daqiqa</span>
+                        <div class="text-pdp-cyan font-bold text-xs uppercase tracking-widest">2-qadam</div>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">Taqdimot Nutqi (Pitch Deck)</h3>
+
+                    <div class="teacher-tip">
+                        <h5 class="text-yellow-500 font-bold text-[10px] mb-1 uppercase">Nutq uchun 5 ta oltin qoida:</h5>
+                        <p class="text-[10px] text-gray-300">Har bir nutq kamida 3-5 daqiqa davom etishi va quyidagilarni o'z ichiga olishi kerak:</p>
+                    </div>
+
+                    <div class="speech-box space-y-4">
+                        <div class="flex gap-4">
+                            <i class="fas fa-id-card text-pdp-cyan mt-1"></i>
+                            <p class="text-[10px] text-gray-300"><b>1. O'zini tanishtirish:</b> Ism, guruh va loyiha nomi.</p>
+                        </div>
+                        <div class="flex gap-4">
+                            <i class="fas fa-question-circle text-pdp-cyan mt-1"></i>
+                            <p class="text-[10px] text-gray-300"><b>2. Muammo:</b> Nega bu bot kerak? Masalan: "Odamlar ovqatga navbatda turmasligi uchun".</p>
+                        </div>
+                        <div class="flex gap-4">
+                            <i class="fas fa-cogs text-pdp-cyan mt-1"></i>
+                            <p class="text-[10px] text-gray-300"><b>3. Texnik mantiq:</b> Aiogram, Keyboard, FSM, Filterlar qanday ishlatildi? (Kodni tushuntirish).</p>
+                        </div>
+                        <div class="flex gap-4">
+                            <i class="fas fa-star text-pdp-cyan mt-1"></i>
+                            <p class="text-[10px] text-gray-300"><b>4. Unique Selling Point:</b> Botning 'mazasi' nimada? (Kreativ qism).</p>
+                        </div>
+                        <div class="flex gap-4">
+                            <i class="fas fa-chart-line text-pdp-cyan mt-1"></i>
+                            <p class="text-[10px] text-gray-300"><b>5. Kelajak:</b> Botga yana qanday funksiyalar qo'shmoqchisiz?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Tanaffus -->
+            <div class="mb-12 relative">
+                <div class="step-dot border-orange-400"></div>
+                <div class="bg-orange-500/10 border border-orange-500/20 p-4 rounded-xl flex items-center justify-between">
+                    <span class="text-sm font-bold text-orange-200"><i class="fas fa-coffee mr-2"></i> Qisqa tanaffus</span>
+                    <span class="text-xs font-bold text-orange-500">5 daqiqa</span>
+                </div>
+            </div>
+
+            <!-- 4. Individual Mashqlar -->
+            <div class="mb-12 relative">
+                <div class="step-dot border-purple-400"></div>
+                <div class="step-card p-6 rounded-2xl border-l-4 border-purple-500 shadow-xl">
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="pdp-badge bg-purple-500/10 text-purple-400"><i class="far fa-clock"></i> 40 daqiqa</span>
+                        <div class="text-purple-400 font-bold text-xs uppercase tracking-widest">3-qadam</div>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-4">Individual Nutq Mashqi</h3>
+                    <div class="teacher-tip">
+                        <h5 class="text-yellow-500 font-bold text-[10px] mb-1 uppercase">Mentor uchun:</h5>
+                        <p class="text-[10px] text-gray-300 leading-relaxed">
+                            Mentor har bir talabaning nutqini eshitib chiqadi. Tanqid qilish o'rniga, "Xuddi shu joyini mana bu so'z bilan aytsang, yanada kuchliroq chiqadi" deb yo'nalish bering. Hayajon bilan ishlashni (nafas olish mashqlari) tushuntiring.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Guruh oldida Repetitsiya -->
+            <div class="mb-12 relative">
+                <div class="step-dot border-green-400"></div>
+                <div class="step-card p-6 rounded-2xl border-l-4 border-green-500">
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="pdp-badge bg-green-500/10 text-green-400"><i class="far fa-clock"></i> 30 daqiqa</span>
+                        <div class="text-green-400 font-bold text-xs uppercase tracking-widest">4-qadam</div>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">Guruh oldida namoyish</h3>
+                    <p class="text-[11px] text-gray-400 mb-4">
+                        O'quvchilar navbatma-navbat guruh oldiga chiqib, botlarini taqdim etadilar. Boshqa o'quvchilar "Mijoz" yoki "Hakam" sifatida savollar berishadi. Bu o'quvchilarni real savollarga tayyorlaydi.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 6. Yakuniy Motivatsiya va Tayyorgarlik -->
+            <div class="mb-12 relative">
+                <div class="step-dot border-orange-500"></div>
+                <div class="step-card p-6 rounded-2xl border-t-4 border-orange-500">
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="pdp-badge bg-orange-500/10 text-orange-500"><i class="far fa-clock"></i> 15 daqiqa</span>
+                        <div class="text-orange-500 font-bold text-xs uppercase tracking-widest">5-qadam</div>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-4">Final Instruksiya</h3>
+                    <div class="bg-orange-500/5 p-4 rounded-xl border border-orange-500/10">
+                        <ul class="text-[11px] text-gray-300 space-y-2 list-disc ml-4 font-medium">
+                            <li>Loyihani GitHub-ga oxirgi marta "commit" qilish;</li>
+                            <li>Railway-da bot doimiy ishlayotganini tekshirish;</li>
+                            <li>Uyda ko'zgu oldida kamida 5 marta nutqni takrorlash;</li>
+                            <li>Imtihon kuni (12-dars) uchun o'quv qurollarini taxt qilib qo'yish.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="py-10 text-center text-gray-600 text-[10px] uppercase tracking-[4px] border-t border-slate-800">
+        &copy; 2026 PDP JUNIOR ACADEMY | EXAM PREPARATION SYSTEM
+    </footer>
+</body>
+</html>
